@@ -1,5 +1,5 @@
 [project]
-name = "mcp-server-apache-airflow"
+name = "iflow-mcp_mcp-server-apache-airflow"
 version = "0.2.9"
 description = "Model Context Protocol (MCP) server for Apache Airflow"
 authors = [
